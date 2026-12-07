@@ -9,7 +9,7 @@ for the make.fun bounty "One Line Only: The Late-for-Work Excuse Contest".
 
 ## Entry
 
-> Sorry I'm late: my house key staged a silent protest inside the lock, and negotiations required a locksmith, a neighbor, and my dignity as collateral.
+> Sorry I'm late: my house key staged a silent protest in the lock, and talks cost a locksmith, a neighbor, and my dignity
 
 ## Run it
 
