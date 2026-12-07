@@ -6,15 +6,14 @@ Writes the single-sentence entry to /output/entry.txt. Stdlib only.
 import os
 
 LINE = (
-    "Sorry I'm late: my house key staged a silent protest inside the "
-    "lock, and negotiations required a locksmith, a neighbor, and my "
-    "dignity as collateral."
+    "Sorry I'm late: my house key staged a silent protest in the lock, "
+    "and talks cost a locksmith, a neighbor, and my dignity"
 )
 
 
 def main():
-    # Gate: one line, an excuse a person could say at the office door.
-    assert 1 <= len(LINE) <= 280, len(LINE)
+    # Gate: one line, 1-120 characters, an excuse for the office door.
+    assert 1 <= len(LINE) <= 120, len(LINE)
     assert "\n" not in LINE
     out_dir = "/output"
     os.makedirs(out_dir, exist_ok=True)
